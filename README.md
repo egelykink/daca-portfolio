@@ -54,13 +54,17 @@ See repositoorium sisaldab minu DACA õppeprojekte ja portfoolio.
 
 &#x20;
 
-### Week 4:
+### Week 4: SQL agregatsioon
 
 - (tulemas...)
 
 &#x20;
 
-### Week 5: 
+### Week 5: Visualiseerimine (disain)
+
+- (tulemas...)
+
+### Week 6: Visualiseerimine (andmelugu)
 
 - (tulemas...)
 
