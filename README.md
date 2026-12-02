@@ -44,19 +44,23 @@ See repositoorium sisaldab minu DACA õppeprojekte ja portfoolio.
 
 - NULL väärtused kasutades IS NULL, COALESCE() ja NULLIF() ✅
 
--  Andmeväljade puhastamine ja ühtlustamine kasutades CAST, TRIM(), UPPER()/LOWER() ja kuupäevafunktsioone ✅
+- Andmeväljade puhastamine ja ühtlustamine kasutades CAST, TRIM(), UPPER()/LOWER() ja kuupäevafunktsioone ✅
 
 &#x20;
 
 ### Week 3: SQL JOINs
 
-- (tulemas...)
+- Tabelite ühendamine INNER JOIN abil, kasutades ON klauslit ja tabeli aliaseid ✅
+- "kadunud" andmete tuvastamine LEFT JOIN + WHERE IS NULL mustriga ✅
+- 3+ tabeli päringud ✅
 
 &#x20;
 
 ### Week 4: SQL agregatsioon
 
-- (tulemas...)
+- Andmete grupeerimine äriloogika järgi, kasutades GROUP BY lauseid ✅
+- Grupeeritud tulemuste filtreerimine HAVING klausliga ja eristamine seda WHERE-st ✅
+- Struktureeritud päringuid CTE- ja window function'itega ✅
 
 &#x20;
 
