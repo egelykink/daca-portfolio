@@ -40,4 +40,37 @@
 
 ## Grupitöö
 
-Nädal 4 eesmärk oli
+Nädal 4 eesmärk oli analüüsida tootekategooriaid , sellel nädalal olin ROLL C - inventuuristatistika  
+
+1. Mida tegin 
+- Kasutasin Urbanstyle'i andmebaasis olevaid tabeleid : products, sales ja lisaks inventory.
+- Kasutatud SQL-tehnikad:
+    - GROUP BY 
+    - HAVING
+    - ROW_NUMBER ja OVER (PARTITION)
+    - CTE'sid
+
+2. Leidsin
+- Meil on 5 erinevat tootekategooriat
+- Meil on toodete nimekirjas 362 toodet millest 12 ei osale ei müügis ega varudes.
+- Kõige müüdavaim toode on meeste riided  4 121 ühikut 18 379 ühikust.
+- Laoseis näitab väga suurt laovaru : 376 785 ühikut kõikide toodete peale kokku.
+- Otsin TOP3 tooteid igas kategoorias.
+
+| category      | productid | product_name                               | sold_quantity | total_revenue | ranking |
+| ------------- | --------- | ------------------------------------------ | ------------- | ------------- | ------- |
+| aksessuaarid  | 1236      | Stiilne puust müts                         | 78            | 16059.42      | 1       |
+| aksessuaarid  | 1086      | Praktiline nahkne sõrmus                   | 75            | 10313.43      | 2       |
+| aksessuaarid  | 1119      | Boheemlaslik kangast kangasvöö             | 70            | 12717.60      | 3       |
+| jalanõusid    | 1033      | Moodne seemisnahkne oxfordid               | 83            | 18377.86      | 1       |
+| jalanõusid    | 1198      | Õhuline sünteetiline kõrge kontsaga kingad | 79            | 21295.56      | 2       |
+| jalanõusid    | 1258      | Minimalistlik seemisnahkne chelsea botased | 71            | 5993.11       | 3       |
+| laste_riided  | 1230      | Minimalistlik villane pühapäevakleit       | 81            | 4458.24       | 1       |
+| laste_riided  | 1222      | Luksuslik softshell komplekt               | 80            | 2023.12       | 2       |
+| laste_riided  | 1083      | Vintage villane püksid                     | 73            | 4977.66       | 3       |
+| meeste_riided | 1060      | Luksuslik puuvillane linane särk           | 73            | 17981.46      | 1       |
+| meeste_riided | 1318      | Elegantne flanellne cargo püksid           | 73            | 15944.66      | 2       |
+| meeste_riided | 1036      | Praktiline puuvillane ülikond              | 72            | 8789.12       | 3       |
+| naiste_riided | 1305      | Sportlik siidine cargo püksid              | 77            | 3909.29       | 1       |
+| naiste_riided | 1137      | Soe džersii cargo püksid                   | 74            | 14390.04      | 2       |
+| naiste_riided | 1238      | Minimalistlik džersii chino püksid         | 72            | 4945.64       | 3       |
