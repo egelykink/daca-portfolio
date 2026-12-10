@@ -66,7 +66,10 @@ See repositoorium sisaldab minu DACA õppeprojekte ja portfoolio.
 
 ### Week 5: Visualiseerimine (disain)
 
-- (tulemas...)
+- Power BI ✅
+    - Diagrammitüübid õigeks äriküsimuseks (joon-, tulp-, sektor-, hajuvusdiagramm, KPI kaart)
+    - Dashboardi paigutus (Z/F muster)
+    - Filtrite ja interaktiivsuse loogika
 
 ### Week 6: Visualiseerimine (andmelugu)
 
