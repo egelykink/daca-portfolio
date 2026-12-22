@@ -17,6 +17,7 @@ Kasutades Supabase keskkonda ning SQL editori koos UrbanStyle andmebaasida:
 - Otsisin tooteid mida pole sales tabelis varem müüdud (12 toodet, seotud products andmebaasi duplikaatidega)
 - 9130 rida saame siis kui vaatame müüke koos kliendibaasiga (10118 - 9130= 988 külalisostud)
 
+##
 
 | Kategooria TOP| summa     |
 | ------------- | --------- |

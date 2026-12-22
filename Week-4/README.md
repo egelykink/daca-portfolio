@@ -57,6 +57,8 @@ Nädal 4 eesmärk oli analüüsida tootekategooriaid , sellel nädalal olin ROLL
 - Laoseis näitab väga suurt laovaru : 376 785 ühikut kõikide toodete peale kokku.
 - Otsin TOP3 tooteid igas kategoorias.
 
+##
+
 | category      | productid | product_name                               | sold_quantity | total_revenue | ranking |
 | ------------- | --------- | ------------------------------------------ | ------------- | ------------- | ------- |
 | aksessuaarid  | 1236      | Stiilne puust müts                         | 78            | 16059.42      | 1       |

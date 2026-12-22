@@ -61,6 +61,7 @@ Analüüs põhines Supabase'is asuval relatsioonilisel andmebaasil. Peamised ana
     -   Kliendisegmentide diagrammile lisati annotatsioon suurklientide arvu ja osakaalu kohta: 24 klienti ehk ligikaudu 0,8% segmenteeritud klientidest.
     -   Müügitulu trendile lisati perioodi keskmist kuumüügitulu näitav viitejoon.
 
+##
 | Mõõdik                                  | Tulemus |
 |-----------------------------------------|---------|
 | Müügitulu 2024                          | 534tuh  |

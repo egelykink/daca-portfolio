@@ -28,7 +28,13 @@ Mina valmistasin Roll-B: Marketing Dashboardi
 - Analüüsisin müügikanaleid, klientide registreerumist, esimest ostu ning korduvoste.
 
 2. Mida leidsin
-- Olulisemad tulemused:
+
+- Minu tähelepanek: registreerumine ei tähenda automaatselt ostu. Turunduse hindamiseks oleks vaja jälgida, kui suur osa uutest registreerunutest teeb hiljem esimese ostu ning millised kanalid toovad kõige väärtuslikumaid kliente.
+- Oluline piirang on see, et meil puudusid kampaaniakulud ja kliendihankimise kulud. Seetõttu ei saa olemasolevate andmete põhjal arvutada kampaaniate tegelikku ROI-d ega CAC-i (kliendi omandamise kulu).
+- Keskmine aeg registreerimisest esimese ostuni oli 524,19 päeva ning mediaan 453 päeva. Need tulemused tundusid äriliselt ebaharilikud. Kuna müügiandmed algavad alles 2023. aastast, ei pruugi andmestikus kajastuv esimene ost olla kliendi tegelik esimene ost. Ehk meil on puudulikud müügiandmed.
+- Korduvostu määr 81,62% kirjeldab vähemalt kahe müügitehinguga kliente olemasolevas andmestikus. See ei tõenda iseenesest klientide pikaajalist lojaalsust ega regulaarset ostukäitumist.  
+
+##
 
 | # | Mõõdik                            | Tulemus |
 |---|-----------------------------------|---------|
@@ -40,10 +46,7 @@ Mina valmistasin Roll-B: Marketing Dashboardi
 | 6 | Korduvostuga kliendid             | 2 082   |
 | 7 | Korduvostu määr                   | 81,62%  |
 
-- Minu tähelepanek: registreerumine ei tähenda automaatselt ostu. Turunduse hindamiseks oleks vaja jälgida, kui suur osa uutest registreerunutest teeb hiljem esimese ostu ning millised kanalid toovad kõige väärtuslikumaid kliente.
-- Oluline piirang on see, et meil puudusid kampaaniakulud ja kliendihankimise kulud. Seetõttu ei saa olemasolevate andmete põhjal arvutada kampaaniate tegelikku ROI-d ega CAC-i (kliendi omandamise kulu).
-- Keskmine aeg registreerimisest esimese ostuni oli 524,19 päeva ning mediaan 453 päeva. Need tulemused tundusid äriliselt ebaharilikud. Kuna müügiandmed algavad alles 2023. aastast, ei pruugi andmestikus kajastuv esimene ost olla kliendi tegelik esimene ost. Ehk meil on puudulikud müügiandmed.
-- Korduvostu määr 81,62% kirjeldab vähemalt kahe müügitehinguga kliente olemasolevas andmestikus. See ei tõenda iseenesest klientide pikaajalist lojaalsust ega regulaarset ostukäitumist.  
+
 
 ##
 
